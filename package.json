@@ -1,0 +1,10 @@
+{
+  "name": "bonsaibauer-github-pages",
+  "private": true,
+  "scripts": {
+    "build": "node githubpages/build.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
